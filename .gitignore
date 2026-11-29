@@ -66,4 +66,3 @@ feedback_analyzer/feedback.db
 node_modules/
 
 .gitignore
-config.bat
